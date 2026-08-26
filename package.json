@@ -1,0 +1,31 @@
+{
+  "name": "auto-pipe-timestamp-stripper",
+  "version": "0.10.0",
+  "description": "Auto-pipes internal links to hide Zettelkasten timestamp prefixes when you accept a link with Enter or a mouse click.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+  },
+  "keywords": [
+    "obsidian",
+    "plugin",
+    "zettelkasten",
+    "links"
+  ],
+  "author": "Clint",
+  "license": "MIT",
+  "devDependencies": {
+    "@codemirror/state": "^6.4.1",
+    "@codemirror/view": "^6.26.0",
+    "@types/node": "^20.11.0",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.20.2",
+    "obsidian": "latest",
+    "tslib": "^2.6.2",
+    "typescript": "^5.4.5"
+  },
+  "allowScripts": {
+    "esbuild@0.20.2": true
+  }
+}

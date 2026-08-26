@@ -1,0 +1,10 @@
+{
+  "id": "auto-pipe-timestamp-stripper",
+  "name": "Auto Pipe Timestamp Stripper",
+  "version": "0.10.0",
+  "minAppVersion": "1.5.0",
+  "description": "Auto-pipes internal links to hide Zettelkasten timestamp prefixes when you accept a link with Enter or a mouse click.",
+  "author": "Clint",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
