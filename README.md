@@ -30,7 +30,7 @@ src/
 ## Build
 
 ```
-npm install
+npm install --legacy-peer-deps
 npm run build          # produces main.js next to manifest.json
 ```
 
